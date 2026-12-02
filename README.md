@@ -33,7 +33,9 @@ The application is intended for anyone looking for cooking inspiration, meal ide
 
 The wireframe illustrates the planned layout of the application, including the search area, recipe results, and recipe details.
 
-*Add your wireframe image here.*
+<img width="887" height="579" alt="wireframe" src="https://github.com/user-attachments/assets/e0ba9c2b-ad12-46a0-ac7f-6aa7dfeb2776" />
+
+
 
 ## 3. Project Links
 

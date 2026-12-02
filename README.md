@@ -98,7 +98,7 @@ An internet connection is required to retrieve recipes from the external API.
 3. Open `index.html` in a web browser.
 4. Make sure you have an internet connection so the external libraries and recipe API can load.
 
-## 9. Testing
+
 
 ## 9. Testing
 
@@ -106,23 +106,31 @@ The application was tested by performing recipe searches, opening recipe details
 
 Testing also included checking how the application responds to empty searches and unsuccessful searches.
 
+
 ### Homepage
 
 The homepage displays the Recipe Finder application and its search field.
 
-![Recipe Finder Homepage](screenshots/homepage.png)
+<img width="731" height="531" alt="homepage" src="https://github.com/user-attachments/assets/275727bd-bd49-4b9a-9bf6-0745ebea3384" />
+
+
 
 ### Search Results
 
 The search results display matching recipes with images, titles, and View Recipe buttons.
 
-![Recipe Search Results](screenshots/search-results.png)
+<img width="776" height="707" alt="search-results" src="https://github.com/user-attachments/assets/9bc9f838-dafc-4c7c-95ec-f4ea265a1298" />
+
+
 
 ### Recipe Details
 
 The recipe details page displays the selected recipe, ingredients, measurements, and cooking instructions.
 
-![Recipe Details](screenshots/recipe-details.png)
+<img width="585" height="818" alt="recipe-details" src="https://github.com/user-attachments/assets/fe65c0bc-7c8d-4c62-8e10-4a6e079f4386" />
+
+
+
 
 ## 10. Challenges and Learning Outcomes
 

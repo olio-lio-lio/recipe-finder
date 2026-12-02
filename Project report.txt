@@ -1,0 +1,90 @@
+# Project 3: JavaScript Application Using External Libraries
+
+## Project Title: Recipe Finder
+
+### 1. Introduction
+
+For this project, I developed a web application called Recipe Finder. The purpose of the application is to help users discover recipes by searching for meal names or ingredients.
+
+The application retrieves recipe information from TheMealDB API and displays the results in a userfriendly interface.
+
+### 2. Technologies Used
+
+The following technologies and external libraries were used:
+
+- **HTML5:** : Used to create the structure of the application.
+- **CSS3:** : Used to customize the appearance and layout.
+- **JavaScript:** : Used to implement the application's functionality.
+- **jQuery:** : Used for event handling, AJAX requests and DOM manipulation.
+- **Bootstrap 5:** : Used to create a responsive and user-friendly interface.
+- **TheMealDB API:** : Used to retrieve recipe information.
+
+### 3. Application Features
+
+The Recipe Finder application includes the following features:
+
+1. Users can enter a recipe name or ingredient into the search field.
+2. The application retrieves matching recipes from TheMealDB API.
+3. Recipe results are displayed as cards containing images and titles.
+4. Users can click the View Recipe button to see more information.
+5. The detailed recipe view displays ingredients, measurements, category, country of origin and cooking instructions.
+6. Users can return to the search results using the Back to Results-button.
+7. The application displays messages when a search field is empty or no matching recipes are found.
+
+### 4. Use of jQuery and AJAX
+
+jQuery was used to simplify JavaScript programming and interact with HTML elements.
+
+Event handlers were used to respond to user actions, such as clicking the search button and selecting a recipe.
+
+AJAX was implemented using jQuery's `$.ajax()` method to communicate with TheMealDB API without reloading the page.
+
+The API returns information in JSON format. 
+JavaScript was used to process the returned data and display the recipes dynamically.
+
+### 5. Responsive Design
+
+Bootstrap 5 was used to help create a responsive layout. Custom CSS was also added to improve the appearance of the application, including the recipe cards, search section and recipe details.
+
+### 6. Testing
+
+The application was tested in a web browser.
+
+The following features were confirmed to be working as intended:
+
+- Searching for recipes.
+- Displaying recipe cards and images.
+- Opening the full recipe details.
+- Displaying ingredients and cooking instructions.
+- Returning to search results.
+- Handling empty searches and unsuccessful searches.
+- Testing the deployed website.
+
+### 7. Deployment and GitHub
+
+The project was uploaded to GitHub using Git for version control.
+The application was deployed using Netlify so that it can be accessed online.
+
+**GitHub Repository:**  
+https://github.com/olio-lio-lio/recipe-finder
+
+**Live Application:**  
+https://recipe-findrr.netlify.app/
+
+### 8. Challenges and Learning Outcomes
+
+During this project, I learned how to work with an external API and process JSON data.
+
+I also gained practical experience using jQuery for event handling, AJAX requests and DOM manipulation.
+
+Another important learning outcome was using Git and GitHub to manage project files and deploying a website through Netlify.
+
+This project further improved my understanding of how HTML, CSS and JavaScript work together to create an interactive web application.
+
+### 9. Conclusion
+
+The Recipe Finder project helped me apply JavaScript knowledge in a practical application using external libraries.
+
+I successfully created and deployed an application that retrieves recipe information from an external API and displays it dynamically.
+
+The project improved my understanding of API integration, jQuery, Bootstrap, GitHub and website deployment.

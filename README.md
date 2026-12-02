@@ -1,46 +1,147 @@
-
 # Recipe Finder
 
-## Project Description
+**Author:** Annina Vento
 
-Recipe Finder is a web application that helps users discover recipes by searching for ingredients or meal names. It uses TheMealDB API to retrieve recipe information and display it in a simple, user-friendly interface.
+## 1. Project Description
 
-## Live Website
+Recipe Finder is a web application that helps users discover recipes by searching for meal names or ingredients. The application uses TheMealDB API to retrieve recipe information and displays the results in a simple, responsive, and user-friendly interface.
 
-https://recipe-findrr.netlify.app/
+Users can browse matching recipes, view their ingredients and measurements, and read cooking instructions.
 
-## Technologies Used
+## 2. Project Plan
 
-- HTML5
-- CSS3
-- JavaScript
-- jQuery
-- Bootstrap 5
-- TheMealDB API
+### Project Idea
 
-## Features
+The idea of this project is to create an easy-to-use recipe search application. Users can enter a meal name or ingredient and find recipes using information retrieved from an external API.
+
+### Intended Users
+
+The application is intended for anyone looking for cooking inspiration, meal ideas, or recipe instructions.
+
+### Planned Features
 
 - Search for recipes by name or ingredient.
-- Display recipe images and titles.
-- View full recipe details.
+- Display matching recipes with images and titles.
+- View detailed recipe information.
 - Display ingredients and measurements.
 - Display cooking instructions.
-- Show recipe category and country of origin.
-- Responsive layout for different screen sizes.
+- Show the recipe category and country of origin.
+- Provide messages when no recipes are found or an error occurs.
+- Allow users to return to the search results.
 
-## How to Run the Project
+### Wireframe
 
-1. Download or clone this repository.
+The wireframe illustrates the planned layout of the application, including the search area, recipe results, and recipe details.
+
+*Add your wireframe image here.*
+
+## 3. Project Links
+
+- **Published application:** https://recipe-findrr.netlify.app/
+- **GitHub repository:** https://github.com/olio-lio-lio/recipe-finder
+- **Demo video:** Add your video link here after publishing it.
+
+## 4. About the Application
+
+Recipe Finder retrieves recipe information from TheMealDB API. Users enter a search term, and the application displays matching recipes.
+
+Each result includes a recipe image, title, and a button for viewing more information. Selecting the button displays the recipe's ingredients, measurements, category, country of origin, and cooking instructions.
+
+## 5. Technologies Used
+
+- **HTML5:** Provides the structure of the application.
+- **CSS3:** Defines the appearance and styling.
+- **JavaScript:** Handles application logic and data processing.
+- **jQuery:** Handles event listeners, AJAX requests, and DOM manipulation.
+- **Bootstrap 5:** Provides responsive layout and interface components.
+- **TheMealDB API:** Supplies recipe information.
+
+## 6. Main Features
+
+### Recipe Search
+
+Users can search for recipes by entering a meal name or ingredient. The application sends an AJAX request to TheMealDB API and displays matching results.
+
+### Recipe Results
+
+Recipes are displayed as cards containing an image, title, and View Recipe button.
+
+### Recipe Details
+
+Users can open a recipe to see its ingredients, measurements, category, country of origin, and cooking instructions.
+
+### Navigation and User Feedback
+
+Users can return to the search results using the Back to Results button. The application also displays messages while searching and when no results are found or an error occurs.
+
+### Responsive Design
+
+Bootstrap 5 and custom CSS help the application adapt to different screen sizes.
+
+## 7. How to Use the Application
+
+1. Open the published Recipe Finder website.
+2. Enter a meal name or ingredient in the search field.
+3. Click the Search button.
+4. Browse the matching recipe cards.
+5. Click View Recipe to see the full recipe.
+6. Click Back to Results to return to the search results.
+
+An internet connection is required to retrieve recipes from the external API.
+
+## 8. Running the Project Locally
+
+1. Download or clone the GitHub repository.
 2. Open the project folder.
 3. Open `index.html` in a web browser.
 4. Make sure you have an internet connection so the external libraries and recipe API can load.
 
-## API Used
+## 9. Testing
 
-The application uses TheMealDB API:
+The application was tested by performing recipe searches, opening recipe details, and returning to the search results.
 
-https://www.themealdb.com/api.php
+Testing also included checking how the application responds to empty searches and unsuccessful searches.
 
-## Author
+*Add screenshots of your application and testing here.*
 
-Student project developed for Project 3: JavaScript Application Using External Libraries.
+## 10. Challenges and Learning Outcomes
+
+During this project, I practised using JavaScript libraries and connecting a web application to an external API.
+
+I learned how to use jQuery to handle user interactions, make AJAX requests, and update webpage content dynamically.
+
+I also gained experience using Bootstrap 5 to create a responsive interface and publishing a website using GitHub and Netlify.
+
+## 11. AI Assistance
+
+ChatGPT was used as a learning and support tool during the development of this project.
+
+AI assistance included:
+- Explaining JavaScript and jQuery concepts.
+- Helping understand AJAX requests and API responses.
+- Supporting code formatting and comments.
+- Helping identify and resolve development issues.
+- Providing guidance with project documentation and deployment.
+
+The code was reviewed and tested during development so that I could understand how the application works and explain its functionality.
+
+## 12. Sources and Acknowledgements
+
+- **TheMealDB API:** https://www.themealdb.com/api.php
+- **Bootstrap:** https://getbootstrap.com/
+- **jQuery:** https://jquery.com/
+- **ChatGPT:** Used for learning support, explanations, and development guidance.
+
+## 13. Known Limitations
+
+The application requires an internet connection to load external libraries and retrieve recipe information.
+
+The recipes displayed depend on the availability and information provided by TheMealDB API.
+
+## 14. Demo Video
+
+*Add the link to your published project demonstration video here.*
+
+## 15. License
+
+Add a license file and specify the selected license here if you choose to distribute the project under an open-source license.

@@ -100,11 +100,29 @@ An internet connection is required to retrieve recipes from the external API.
 
 ## 9. Testing
 
+## 9. Testing
+
 The application was tested by performing recipe searches, opening recipe details, and returning to the search results.
 
 Testing also included checking how the application responds to empty searches and unsuccessful searches.
 
-*Add screenshots of your application and testing here.*
+### Homepage
+
+The homepage displays the Recipe Finder application and its search field.
+
+![Recipe Finder Homepage](screenshots/homepage.png)
+
+### Search Results
+
+The search results display matching recipes with images, titles, and View Recipe buttons.
+
+![Recipe Search Results](screenshots/search-results.png)
+
+### Recipe Details
+
+The recipe details page displays the selected recipe, ingredients, measurements, and cooking instructions.
+
+![Recipe Details](screenshots/recipe-details.png)
 
 ## 10. Challenges and Learning Outcomes
 

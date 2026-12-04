@@ -172,4 +172,4 @@ The recipes displayed depend on the availability and information provided by The
 
 ## 15. License
 
-Add a license file and specify the selected license here if you choose to distribute the project under an open-source license.
+No open-source license has been selected for this project.
